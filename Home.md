@@ -1,1 +1,1 @@
-Welcome to the EmptyPage wiki!
+![title](https://s.linhey.com/emptypage-17.png)
