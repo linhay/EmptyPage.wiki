@@ -19,6 +19,14 @@ collectionView.ep.set(emptyView: emptyView)
 
 EmptyPage will automatically determine whether the data in the DataSource is empty after UICollectionView executes `reloadData()`, and then decide whether to display the empty view.
 
+## Next Steps
+We prepared a [wiki page](https://github.com/linhay/EmptyPage/wiki). You can find tons of useful things there.
+
+- Installation Guide - Follow it to integrate Kingfisher into your project.
+- Cheat Sheet- Curious about what EmptyPage could do and how would it look like when used in your project? See this page for useful code snippets. If you are already familiar with Kingfisher, you could also learn new tricks to improve the way you use EmptyPage!
+- API Reference - Lastly, please remember to read the full whenever you may need a more detailed reference.
+
+
 ## Requirements:
 
 - iOS 9.0+
@@ -26,10 +34,13 @@ EmptyPage will automatically determine whether the data in the DataSource is emp
 
 EmptyPage 4.x is NOT fully compatible with version 3.x.
 
-# Other
+## Other
 
-Future of EmptyPage
+### Future of EmptyPage
 
 I want to keep EmptyPage lightweight. This framework will focus on solving the empty state management of the view. This doesn’t mean the framework can’t be improved. EmptyPage is far from perfect, so necessary and useful updates will be made to make it better.
 
+### Developments and Tests
+
+Any contributing and pull requests are warmly welcome. However, before you plan to implement some features or try to fix an uncertain issue, it is recommended to open a discussion first. It would be appreciated if your pull requests could build and with all tests green. :)
 
