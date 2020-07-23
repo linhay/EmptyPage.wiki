@@ -19,7 +19,8 @@ collectionView.ep.set(emptyView: emptyView)
 
 EmptyPage will automatically determine whether the data in the DataSource is empty after UICollectionView executes `reloadData()`, and then decide whether to display the empty view.
 
-A More Advanced Example
+## A More Advanced Example
+
 Use pre-made templates to easily complete the configuration and binding of empty state pages:
 
 
