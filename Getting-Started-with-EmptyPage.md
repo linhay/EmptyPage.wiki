@@ -8,4 +8,11 @@
 - [x] Support global configuration view manager
 - [x] Provide pre-made templates
 
+## Enjoy EmptyPage
 
+The simplest use case is to use the extension of UICollectionView to bind an empty state view:
+
+```swift
+let emptyView = CustomEmptyView()
+collectionView.ep.set(emptyView: emptyView)
+``` 
