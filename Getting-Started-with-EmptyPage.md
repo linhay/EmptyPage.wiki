@@ -22,8 +22,8 @@ EmptyPage will automatically determine whether the data in the DataSource is emp
 ## Next Steps
 We prepared a [wiki page](https://github.com/linhay/EmptyPage/wiki). You can find tons of useful things there.
 
-- Installation Guide - Follow it to integrate Kingfisher into your project.
-- Cheat Sheet- Curious about what EmptyPage could do and how would it look like when used in your project? See this page for useful code snippets. If you are already familiar with Kingfisher, you could also learn new tricks to improve the way you use EmptyPage!
+- [Installation Guide](https://github.com/linhay/EmptyPage/wiki/Installation-Guide) - Follow it to integrate Kingfisher into your project.
+- [Cheat Sheet](https://github.com/linhay/EmptyPage/wiki/Cheat-Sheet) - Curious about what EmptyPage could do and how would it look like when used in your project? See this page for useful code snippets. If you are already familiar with Kingfisher, you could also learn new tricks to improve the way you use EmptyPage!
 - API Reference - Lastly, please remember to read the full whenever you may need a more detailed reference.
 
 
