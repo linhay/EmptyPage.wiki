@@ -16,3 +16,5 @@ The simplest use case is to use the extension of UICollectionView to bind an emp
 let emptyView = CustomEmptyView()
 collectionView.ep.set(emptyView: emptyView)
 ``` 
+
+EmptyPage will automatically determine whether the data in the DataSource is empty after UICollectionView executes `reloadData()`, and then decide whether to display the empty view.
