@@ -7,6 +7,7 @@
 - [x] Support any form of custom view
 - [x] Support global configuration view manager
 - [x] Provide pre-made templates
+- [x] Provide managers with state management
 
 ## Enjoy EmptyPage
 
